@@ -4,5 +4,5 @@
 - Skilled Attack: Higher Damage attacks that use up stamina.
 - Defend: Lessens damage taken from enemy attacks.
 
--Floors: Each floor of the dungeon, which serves as the "level" the player is on.
--Rooms: There are multiple rooms per floor. These contain monster encounters-players must clear rooms by defeating enemies to progress.
+- Floors: Each floor of the dungeon, which serves as the "level" the player is on.
+- Rooms: There are multiple rooms per floor. These contain monster encounters-players must clear rooms by defeating enemies to progress.
