@@ -1,4 +1,4 @@
-#Art Style Guide
+#Art Style Guide#
 ![](https://media.discordapp.net/attachments/1350016496746631168/1350309086725673030/art_style_guide.png?ex=67f0a2d5&is=67ef5155&hm=79a7f2c02bf79036986b70b17bff5308f6df206041efdaf4bcb0c0de4669834e&=&format=webp&quality=lossless&width=1606&height=1358)
 Main Elements:
 - Thick, black linework
