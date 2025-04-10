@@ -5,7 +5,7 @@ Note: Monsters can appear in multiple levels. This just covers when they can be 
 * Main Monster (M)- The more difficult monsters to fight.
 * Boss Fight (B)- Much more difficult monsters to fight.
 
-# FLOOR 8 #
+# FLOOR 1 #
 A drab, scruffy hole in the ground. No life, only rocks. Only the rats and parasites like feeding here on scraps.
 
 ## Rat (S) ##
@@ -17,7 +17,7 @@ A parasitic worm looking to eat into the inside of its host.
 * Base Attack: Bite
 
 
-# FLOOR 7 #
+# FLOOR 2 #
 Slightly bigger hole in the ground. Still infested with rats and worms, but also creatures that like digging themselves into the ground.
 
 ## Helmet Lurker (S) ##
@@ -30,7 +30,7 @@ A piece of wood that is constantly on fire and likes to toast its victims.
 * Special Attack: Bonfire
 
 
-# FLOOR 6 #
+# FLOOR 3 #
 A floor that is a moist, humid environment. Invading monsters that need water/humidity to survive like being here.
 
 ## Mushroom Dropper (M) ##
@@ -46,7 +46,7 @@ A gelatinous blob containing water with bubbles for organisms to breathe. Carrie
 * Special Attack: Feast! Spews out piranhas to bite party members.
 
 
-# FLOOR 5 #
+# FLOOR 4 #
 Still moist, but the water here seems clearer. More deep sea blobs seem to be camping out here. 
 
 ## Blobmorph (S) ##
@@ -54,7 +54,7 @@ A blobby creature who can morph its shape and jump onto targets by bouncing to b
 * Base Attack: Bounce Bite
 
 
-# FLOOR 4 #
+# FLOOR 5 #
 Moss and vines seem to grow here. Dryer area. More prisoners down here.
 
 ## Messenger Bird (S) ##
@@ -73,7 +73,7 @@ A brain that flies and eats through people’s skulls to ingest their brains to 
 * Base Attack: Head Scratcher
 
 
-# FLOOR 3 #
+# FLOOR 6 #
 A big area with way more prisoners. It’s clear the monsters are impacted too.
 
 ## Worm Walker (M) ##
@@ -92,7 +92,7 @@ A pair of hands which eat the same way someone would make a “talking” motion
 
 
 
-# FLOOR 2 #
+# FLOOR 7 #
 Actual things seem to grow as there’s a bit of light here.
 
 ## Snail Parasite man (M) ##
@@ -109,5 +109,5 @@ A flying head with wings growing out of its ears. Has a mouth that pushes all th
 * Special Attack: Face attach (attached to a party member's face by its teeth.)
 
 
-# FLOOR 1 #
+# FLOOR 8 #
  (B) FINAL BOSS GUY. He needs to be uncannily humanoid but strong. And creepy.
