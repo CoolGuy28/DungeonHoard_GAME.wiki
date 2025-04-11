@@ -101,6 +101,12 @@ Prisoner inhabited by a snail parasite, making them act like they’re on psyche
 * Base Attack: Eye poke
 * Special attack: Snail Trail Slows down and poisons party members.
 
+## Human Trap (M) ##
+A humanoid carnivorous plant that looks delicious to draw people in. Grows flowers and fruit to bring in starving prisoners to trap them.
+
+* Base Attack: Vine Spikes
+* Special Attack: Stomach Acid
+
 
 ##  Flying Head Mouth (S) ##
 A flying head with wings growing out of its ears. Has a mouth that pushes all the facial features away in favour of its mouth.
