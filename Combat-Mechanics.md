@@ -1,6 +1,6 @@
 # Combat Actions #
 * Attack - Makes a basic physical attack using the characters equipped weapon.
-* Skills - Choose from a list of skills the character has which may be physical or magic and usually will cost an amount of mana.
+* Skills - Choose from a list of skills the character has which may be physical or magic and usually will cost an amount of energy.
 * Guard - Gain an increased defence condition for until your next turn.
 * Items - Choose from a shared list of items which can be used.
 * Help - Target a downed ally helping them up and giving them 1 hit point.
