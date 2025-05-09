@@ -7,18 +7,30 @@
 
 ### Personas
 Name: John
-Age: 38
-Job: Office Job
-Catchphrase: “Simpler systems are a great way to focus on the main experience”
-Games they enjoy: Old-School RPGs. Pokemon, Final Fantasy, the original Baldur’s Gate, Earthbound.
-Don’t like: Large MMORPGs, games that feel like a time sink, gacha games.
+
+* Age: 38
+
+* Job: Office Job
+
+* Catchphrase: “Simpler systems are a great way to focus on the main experience”
+
+* Games they enjoy: Old-School RPGs. Pokemon, Final Fantasy, the original Baldur’s Gate, Earthbound.
+
+* Don’t like: Large MMORPGs, games that feel like a time sink, gacha games.
+
+
 
 Name: Sarah
-Age: 18
-Job: University Student
-Catchphrase: “I like taking my time to plan and strategise, it’s less stressful.”
-Games they Enjoy: Pokemon, Undertale, Deltarune, Darkest Dungeon, Fear and Hunger.
-Don’t like: Real time combat, FPS shooters, games like League of Legends and Valorant.
+
+* Age: 18
+
+* Job: University Student
+
+* Catchphrase: “I like taking my time to plan and strategise, it’s less stressful.”
+
+* Games they Enjoy: Pokemon, Undertale, Deltarune, Darkest Dungeon, Fear and Hunger.
+
+* Don’t like: Real time combat, FPS shooters, games like League of Legends and Valorant.
 
 ***
 
