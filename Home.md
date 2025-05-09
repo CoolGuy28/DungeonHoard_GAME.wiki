@@ -1,7 +1,8 @@
 Welcome to the Dungeon Hoard wiki!
 
-* [Audience Interaction](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Audience-Interaction)
 * [Aesthetics](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Aesthetics)
+* [Asset List](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Asset-List)
+* [Audience Interaction](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Audience-Interaction)
 * [Coding Standards](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Naming-Standards)
 * [Combat Mechanics](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Combat-Mechanics)
 * [Game Design](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Game-Design)
