@@ -1,0 +1,4 @@
+* The first five minutes of Dungeon Hoard involve the introduction of the Overworld and Combat phases of the core game experience. It provides players with an opportunity to explore both game modes and establishes the first stage.
+* Within the first stage, the player is given their first introduction to the player characters and their abilities, in addition to a few humble examples of the horrifying and ghastly creatures that are to be expected within the dungeon.
+
+* _There is also an introduction cutscene planned for a now-undetermined future build of the game, which would seek to introduce non-gameplay-related elements of the game setting and player characters, such as atmosphere and personalities, respectively._
