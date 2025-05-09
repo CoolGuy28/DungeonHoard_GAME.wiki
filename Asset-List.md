@@ -1,0 +1,30 @@
+## Combat
+### Animations
+* Yaya, Krishna & Amita - Idle
+
+* All Monsters - Idle
+
+### Sprites
+* Yaya, Krishna & Amita - Basic Attack
+* Yaya, Krishna & Amita - Levelled Attacks (1, 2, 3)
+* Yaya, Krishna & Amita - Reviving
+* Yaya, Krishna & Amita - Taking Damage
+* Yaya, Krishna & Amita - Downed
+
+* All Monsters - Basic Attack, Special Attack (for those relevant)
+
+### VFX
+* Yaya, Krishna & Amita - Basic Attack
+* Yaya, Krishna & Amita - Levelled Attacks (1, 2, 3)
+
+* All Monsters - Basic Attack, Special Attack (for those relevant)
+
+***
+
+## Overworld
+### Animations
+* Yaya, Krishna & Amita - Idle
+* Yaya, Krishna & Amita - Walking
+
+* All Monsters - Idle
+* All Monsters - Walking
