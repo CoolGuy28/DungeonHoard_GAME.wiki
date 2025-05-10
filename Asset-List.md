@@ -28,3 +28,15 @@
 
 * All Monsters - Idle
 * All Monsters - Walking
+
+***
+
+## UI
+
+*Icons:*
+
+* Logo
+*Attack (sword)
+*Items (Backpack)
+*Skills
+*Help
