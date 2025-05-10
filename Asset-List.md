@@ -36,7 +36,10 @@
 *Icons:*
 
 * Logo
-*Attack (sword)
-*Items (Backpack)
-*Skills
-*Help
+* Attack (sword)
+* Items (Backpack)
+* Skills
+* Help  
+  
+Sizes 1024x1024
+
