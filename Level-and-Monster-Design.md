@@ -10,11 +10,13 @@ A drab, scruffy hole in the ground. No life, only rocks. Only the rats and paras
 
 ## Rat (S) ##
 * Base Attack: Bite
-* Special Attack: Fleas- Bullet Hell (Shakes itself to summon fleas)
+* Special Attack: Fleas- Bullet Hell (Shakes itself to summon fleas)  
+*Nicole*
 
 ## Worm (S) ##
 A parasitic worm looking to eat into the inside of its host.
-* Base Attack: Bite
+* Base Attack: Bite  
+*Nicole*
 
 
 # FLOOR 2 #
@@ -27,7 +29,8 @@ A small crab-like creature that hides in helmets, ready to attack. Has higher de
 ## Firewood (M) ##
 A piece of wood that is constantly on fire and likes to toast its victims.
 * Base Attack: Fire
-* Special Attack: Bonfire
+* Special Attack: Bonfire  
+*Nicole*
 
 
 # FLOOR 3 #
@@ -37,7 +40,8 @@ A floor that is a moist, humid environment. Invading monsters that need water/hu
 A mushroom whose digestive system is in the cap of the mushroom. Their mouth is on the underside of the cap, where it drops down on its victim, blending them with its teeth.
 
 * Base Attack: Bite
-* Special Attack: Dropper! (Jumps down and attempts to blend party members with teeth.) Could it be bullet hell style? Leads to bleeding condition.
+* Special Attack: Dropper! (Jumps down and attempts to blend party members with teeth.) Could it be bullet hell style? Leads to bleeding condition.  
+*Nicole*
 
 ## Deep Sea Blob (M) ##
 A gelatinous blob containing water with bubbles for organisms to breathe. Carries piranhas that will feast on whatever the blob latches itself onto.
@@ -51,7 +55,8 @@ Still moist, but the water here seems clearer. More deep sea blobs seem to be ca
 
 ## Blobmorph (S) ##
 A blobby creature who can morph its shape and jump onto targets by bouncing to bite off parts of its victims. Slippery and hard to keep hold of.
-* Base Attack: Bounce Bite
+* Base Attack: Bounce Bite  
+*Nicole*
 
 
 # FLOOR 5 #
@@ -80,7 +85,8 @@ A big area with way more prisoners. It’s clear the monsters are impacted too.
 Bottom half of a human controlled by a worm that has eaten through it. Blind, but can sense people through movement.
 
 * Base Attack: Crunch
-* Special Attack: Lunge Sprint
+* Special Attack: Lunge Sprint  
+*Nicole*
 
 
 ## Hand Puppet (S) ##
@@ -116,4 +122,8 @@ A flying head with wings growing out of its ears. Has a mouth that pushes all th
 
 
 # FLOOR 8 #
- (B) FINAL BOSS GUY. He needs to be uncannily humanoid but strong. And creepy.
+
+## The Old King (B) ##
+The ruler of the kingdom gone corrupt after the famine broke out. On a quick glance he looks human, but if you look too long he starts to look less human.  Could possibly have experimented on himself causing the uncanny look.  
+
+* Attacks: _to be added_
