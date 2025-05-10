@@ -33,7 +33,10 @@
 
 ## UI
 
-*Icons:*
+* Health Bar
+* Stamina Bar
+  
+**Icons:**
 
 * Logo
 * Attack (sword)
