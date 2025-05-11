@@ -1,3 +1,8 @@
+# Controls #
+* Arrow Keys - Navigate the overworld and menus.
+* Z - Select
+* X - Exit
+
 # Combat Actions #
 * Attack - Makes a basic physical attack using the characters equipped weapon.
 * Skills - Choose from a list of skills the character has which may be physical or magic and usually will cost an amount of energy.
@@ -43,5 +48,6 @@ Making magic attacks results in a bullethell minigame. When a unit uses a magic 
 * coldRes - Multiplies the damage received by cold damage attacks. _(Default:1)_
 * healingEffect - Multiplies healing value. _(Default:1)_
 * accuracy - Determines the length of the accuracy bar when making physical attacks. _(Default:1)_
+* speed - When an attack is mad speed is multiplied by their accuracy making it harder or easier to hit. _(Default:1)_
 * critPercent - A percentage of the accuracy bar that would result in a critical hit eg. 0.1 = 10% of the accuracy bar is a crit. _(Default:0.1)_
 * critMultiplier - Multiplies damage dealt on a critical hit _(Default:1.6)_
