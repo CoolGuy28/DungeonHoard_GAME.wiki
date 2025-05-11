@@ -26,8 +26,10 @@ The famine only grew worse as time passed on, his army weakening. The King disco
 Consisting of several floors, the dungeons had been the last to be over-run by the Old King. Those on the lowest floor don't know of the ravaging happening on the surface. What originally held criminals now was home to what would either feed the Old King's army or join it. Those closer to the ground floor were brought to get experimented on, the rest became food. 
 
 * Floors 1-3
-The lowest floors in the dungeon, where possibly last of the humans remain, and where the players are found. Cells are empty, not a person in sight, just the occasional worm and rat, but the walls show markings of something else. Claws too large and deep to be rats, slime trails that couldn't be left by just a worm, blood that seems too fresh. Travelling further through and further up, more and more of the creatures become present and more dangerous.
+The lowest floors in the dungeon, where possibly last of the humans remain, and where the players are found. Cells are empty, not a person in sight, just the occasional worm and rat, but the walls show markings of something else. Claws too large and deep to be rats, slime trails that couldn't be left by just a worm, blood that seems too fresh. Travelling further through and further up, more and more of the creatures become present and more dangerous, but there seemed to be an odd absence of prisoners. Human ones at least.
+
 * Floors 4-5  
-More prisoners are present here, but not exactly alive. And not exactly human.
+More prisoners are present here, but not exactly alive. And not exactly human. It's clear something wrong has happened here, and that something worse is happening on the surface. The creatures on these floors seem to become more human, half formed.
 
 * Floors 6-8  
+The final floors until escape. The creatures are more human, if not completely human, though there is something off about them. Then there came the King, human on the surface, at least on a glance.
