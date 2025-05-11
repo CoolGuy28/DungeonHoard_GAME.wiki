@@ -27,20 +27,21 @@ For the player to progress through the game they must encounter and defeat enemi
 * When a player encounters a monster it shifts to a battle scene
 * Player encounters 2-3 monsters at a time
 * Earlier floors will have easier monsters to fight, progressively getting more difficult
-* Players are able to do several actions in battle: Attack, skills, guard, use items and help *(Full list of actions can be found in [Combat Mechanics](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Combat-Mechanics) )*
+* Players are able to do several actions in battle: Attack, skills, guard, use items and help *(Full list of actions and attacks can be found in [Combat Mechanics](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Combat-Mechanics) )*
 * If player defeats all enemies, they are able to loot items and return to the overworld to progress
 * If all player characters die, combat will end and the game starts from the last save
 
 ### Items:
 
-During encounters and while exploring the overworld, players are able to use items they collect, which can either affect the players or enemies. 
+During encounters and while exploring the overworld, players are able to use items they collect, which can either affect the players or enemies. The player will also be able to find different weapons for the characters.
   
 **Items**
 * Bandages: Heals the player and removes the bleeding condition
 * Human Flesh: Consume to remove mutations and reduce corruption
+* Snowcone: Removes burning condition 
+* Antidote: Removes poison condition 
 * Needle: Applies bleeding to your opponents
 * Poison: Induce poison damage to your opponents  
-* Snowcone: Removes burning condition  
   
 **Weapons**  
 * Battle Axe: Default weapon for Krishna
