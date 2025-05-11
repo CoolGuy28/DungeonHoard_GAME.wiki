@@ -13,8 +13,10 @@
 * Top down view
 * Player controls Yaya as Krishna and Amita follow behind
 * If players get too close to an enemy they approach the player and start the battle
+* Players are also able to find loot through out the different floors
 * To progress they must clear through different rooms and encounter different enemies
 * Once the different rooms are cleared the player can move up one floor/level
+* Each floor has its own design and monsters, though previous monsters can still be encountered
 
 ### Encounters:
 
