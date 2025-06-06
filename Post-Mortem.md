@@ -1,12 +1,14 @@
 # What went well?
-*  Basic gameplay mechanics
+*  Basic gameplay mechanics are showcased
 *  Overall art style/aesthetic of the game
-*  Solid difficulty for an introductory stage
+*  Solid difficulty and variety of enemies for an introductory stage
+*  Good group cohesion
 # What didn't go well?
-*  Minor bugs (George add on)
 *  UI Issue and readability issues
 *  Understanding game controls
 *  Miscommunication in how player characters perform within the team
+*  Minor 1-minute fix bugs that were overlooked before test build was uploaded
+*  Trello management could've been improved
 # What would we do differently? 
 *  UI or lack thereof. Issues with readability as there was not much thought into the UI until playtesting which resulted in some issues in understanding what the UI was. Ideally we would have made some more readable placeholder icons. 
 *  There was also the issue of players not fully understanding the controls of the game, so putting in a "how to play/controls" section would have been a help for players
