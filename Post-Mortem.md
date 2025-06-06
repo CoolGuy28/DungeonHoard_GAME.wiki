@@ -3,6 +3,7 @@
 *  Overall art style/aesthetic of the game
 *  Solid difficulty and variety of enemies for an introductory stage
 *  Good group cohesion
+*  Solid wiki
 # What didn't go well?
 *  UI Issue and readability issues
 *  Understanding game controls
