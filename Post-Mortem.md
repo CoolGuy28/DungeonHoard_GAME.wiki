@@ -5,7 +5,7 @@
 *  Good group cohesion
 *  Solid wiki
 # What didn't go well?
-*  UI Issue and readability issues
+*  UI issues and art readability issues
 *  Understanding game controls
 *  Miscommunication in how player characters perform within the team
 *  Minor 1-minute fix bugs that were overlooked before test build was uploaded
