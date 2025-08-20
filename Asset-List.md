@@ -12,6 +12,9 @@
 * Yaya, Krishna & Amita - Downed
 
 * All Monsters - Basic Attack, Special Attack (for those relevant)
+* All Monsters - Taking Damage
+* All Monsters - Idle
+* All Monsters - Downed
 
 ### VFX
 * Yaya, Krishna & Amita - Basic Attack
