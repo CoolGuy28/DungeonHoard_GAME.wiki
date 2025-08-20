@@ -32,6 +32,25 @@ For the player to progress through the game they must encounter and defeat enemi
 * If player defeats all enemies, they are able to loot items and return to the overworld to progress
 * If all player characters die, combat will end and the game starts from the last save
 
+### Characters:
+
+Each playable character should have it's own distinct playstyle and are unique enough from each other to want to keep all of them alive during combat.
+
+**Yaya**
+* Playstyle: Rouge
+* Should be harder to hit for enemies, being the "stealthiest" of the trio
+* Based on physical damage, but skills should allow for critical hits to be easier to achieve
+
+**Krishna**
+* Playstyle: Tank
+* Able to take the most damage while dealing a heavy amount of physical damage
+* Skills would do "physical damage" while giving a status effect, or such as the third level attack and acts like a critical hit and kills the enemy instantly
+
+**Amita**
+* Playstyle: Mage/Cleric
+* Weaker when it comes to physical attacks, but using skills should deal heavy damage at the cost of using up the groups stamina
+* Healing from Amita should also be much more significant than item healing
+
 ### Items:
 
 During encounters and while exploring the overworld, players are able to use items they collect, which can either affect the players or enemies. The player will also be able to find different weapons for the characters.
