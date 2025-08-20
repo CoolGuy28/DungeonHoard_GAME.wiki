@@ -127,3 +127,5 @@ A flying head with wings growing out of its ears. Has a mouth that pushes all th
 The ruler of the kingdom gone corrupt after the famine broke out. On a quick glance he looks human, but if you look too long he starts to look less human.  Could possibly have experimented on himself causing the uncanny look.  
 
 * Attacks: _to be added_
+* Had a second "phase" to make the fight more difficult
+* Special attacks should be unique to him (Possible has 2 special attacks rather than just 1 like other enemies)
