@@ -21,11 +21,12 @@ For the player to progress through the game they must encounter and defeat enemi
 * To progress they must clear through different rooms and encounter different enemies
 * Once the different rooms are cleared the player can move up one floor/level
 * Each floor has its own design and monsters, though previous monsters can still be encountered
+* Stamina should be replenished in the overworld between battles
 
 ### Encounters:
 
 * When a player encounters a monster it shifts to a battle scene
-* Player encounters 2-3 monsters at a time
+* Player encounters 2-3 monsters at a time, 3 max
 * Earlier floors will have easier monsters to fight, progressively getting more difficult
 * Players are able to do several actions in battle: Attack, skills, guard, use items and help *(Full list of actions and attacks can be found in [Combat Mechanics](https://github.com/CoolGuy28/DungeonHoard_GAME/wiki/Combat-Mechanics) )*
 * If player defeats all enemies, they are able to loot items and return to the overworld to progress
