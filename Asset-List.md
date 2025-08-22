@@ -16,6 +16,20 @@
 * All Monsters - Idle
 * All Monsters - Downed
 
+### Boss
+## Phase 1
+* Idle
+* Hurt
+* Basic Attack
+* Downed
+* Special Attacks (1,2,3) 
+
+## Phase 2
+* Idle
+* Hurt 
+* Attack
+* Special Attack
+
 ### VFX
 * Yaya, Krishna & Amita - Basic Attack
 * Yaya, Krishna & Amita - Levelled Attacks (1, 2, 3)
