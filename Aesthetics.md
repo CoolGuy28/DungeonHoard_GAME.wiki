@@ -66,6 +66,13 @@ Main Inspirations
 * The Guardsman would have to have some authority to be able to guarantee freedom for the Thief and Mage. He’s guarding the bottom of the dungeon, so he’d have to be tough and entrusted with guarding that area.
 * General dark medieval fantasy look to the designs.
 
+# Overworld Design
+* Style switches to 32 bit pixel art when in the over world
+* Party members are 32x64, except for Krishna who is slightly larger than the other characters
+* Monsters are 32x32 or 32x64, depending on which monster
+* Tiles are 32x32
+* Each floor can be slightly differentiated by colour
+
 
 
 
