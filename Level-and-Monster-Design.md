@@ -126,6 +126,15 @@ A flying head with wings growing out of its ears. Has a mouth that pushes all th
 ## The Old King (B) ##
 The ruler of the kingdom gone corrupt after the famine broke out. On a quick glance he looks human, but if you look too long he starts to look less human.  Could possibly have experimented on himself causing the uncanny look.  
 
-* Attacks: _to be added_
-* Had a second "phase" to make the fight more difficult
-* Special attacks should be unique to him (Possible has 2 special attacks rather than just 1 like other enemies)
+### Stage 1 ### 
+
+* Appearance: Looks to be human wearing flowing white robes, crown perched on his head and has a greying beard.
+* Attacks: The Old Kings has 3 special attacks:
+> * Stoning: Where the player has to dodge stones in a bullet hell style minigame
+> * The Gallows: Player is put in a flappy bird style minigame where they have to successfully get through a series of nooses
+> * The Guillotine: Player doges falling guillotines for a period of time
+
+### Stage 2 ###
+
+* Appearance: Becomes more monstrous in looks, body elongating and deforming as his face breaks into an uncanny smile, eyes dead and hollow.
+* Attacks: TO BE ADDED
