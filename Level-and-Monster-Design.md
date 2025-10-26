@@ -6,7 +6,7 @@ Note: Monsters can appear in multiple levels. This just covers when they can be 
 * Boss Fight (B)- Much more difficult monsters to fight.
 
 # FLOOR 1 #
-A drab, scruffy hole in the ground. No life, only rocks. Only the rats and parasites like feeding here on scraps.
+A drab, scruffy hole in the ground. No life, only rocks. Only the rats and parasites like feeding here on scraps. Basic dungeon layout with cells lining the walls. The guards room can be found at the far east side of the floor, and a basement can be explored, where a torture chamber lies. The exit is a staircase leading to the next floor, locked behind a door where the key is hidden.
 
 ## Rat (S) ##
 * Base Attack: Bite
@@ -20,7 +20,7 @@ A parasitic worm looking to eat into the inside of its host.
 
 
 # FLOOR 2 #
-Slightly bigger hole in the ground. Still infested with rats and worms, but also creatures that like digging themselves into the ground.
+The next floor is more cells, the most western side of the floor blocked off by rubble. Here you can find the Rat NPC. The exit is the next staircase to the east side.
 
 ## Helmet Lurker (S) ##
 A small crab-like creature that hides in helmets, ready to attack. Has higher defense when in “protection mode” but is very weak when out of helmet.
@@ -34,7 +34,7 @@ A piece of wood that is constantly on fire and likes to toast its victims.
 
 
 # FLOOR 3 #
-A floor that is a moist, humid environment. Invading monsters that need water/humidity to survive like being here.
+A floor that is a moist, humid environment. Invading monsters that need water/humidity to survive like being here. Exit is blocked by an immovable pile of fish, players will need to find something to move the blockade, such as some dynamite.
 
 ## Mushroom Dropper (M) ##
 A mushroom whose digestive system is in the cap of the mushroom. Their mouth is on the underside of the cap, where it drops down on its victim, blending them with its teeth.
@@ -51,7 +51,7 @@ A gelatinous blob containing water with bubbles for organisms to breathe. Carrie
 
 
 # FLOOR 4 #
-Still moist, but the water here seems clearer. More deep sea blobs seem to be camping out here. 
+Still moist, but the water here seems clearer. More deep sea blobs seem to be camping out here. The exit for this floor has two different ways to get to it. The first way is by removing a pile of rubble from the doorway. The second is a secret hallway found in the Guard's room, which gives access to the exit and some secret loot only obtainable that way.
 
 ## Blobmorph (S) ##
 A blobby creature who can morph its shape and jump onto targets by bouncing to bite off parts of its victims. Slippery and hard to keep hold of.
@@ -137,4 +137,7 @@ The ruler of the kingdom gone corrupt after the famine broke out. On a quick gla
 ### Stage 2 ###
 
 * Appearance: Becomes more monstrous in looks, body elongating and deforming as his face breaks into an uncanny smile, eyes dead and hollow.
-* Attacks: TO BE ADDED
+* Attacks: 
+> * War Cry: Summon other monsters to temporarily fight for him
+> * Salivate: Decreases party member's accuracy
+> * Low Blow: Deals a massive amount of physical damage to the party
