@@ -22,7 +22,7 @@
 * Still little communication with our coder. While communication between artists had improved, we still didn't know what the coder was up to until the day of class
 # What would we do differently?
 ## GAME WISE
-* There could've been more focus on writing narrative rather than just gameplay
+* There could've been a week where the focus was on writing narrative moments rather than just gameplay
 * I hate working with sound 😖 I probably should've made someone else do this because I kept ending up putting it off
 ## TEAM WISE
 * Better organising marketing materials, having left those for too last minute with Lets Break Games
