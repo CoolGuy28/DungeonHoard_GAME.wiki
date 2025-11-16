@@ -25,7 +25,7 @@
 # What would we do differently?
 ## GAME WISE
 * There could've been a week where the focus was on writing narrative moments rather than just gameplay
-* I hated working with sound 😖 I probably should've made someone else do this because I kept putting it off
+* I hated working with sound 😖 I probably should've had someone else help out with this because I kept putting it off
 ## TEAM WISE
 * Better organising marketing materials, having left those for too last minute with Lets Break Games
 * Again, just more communication between coder and other members.
