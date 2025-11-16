@@ -1,4 +1,4 @@
-# # What went well?
+# What went well?
 ## GAME WISE
 * Players had a much easier time understanding the game and it's mechanics compared to first semester.
 * Clear improvements with UI and visuals (such as understanding what player/enemy is being selected)
@@ -11,7 +11,7 @@
 * Very rarely were we behind on tasks
 * There was progress being made every week
 
-##  What didn't go well?
+# What didn't go well?
 ## GAME WISE
 * We didn't manage to get enemies animated in the overworld or sprites for their corpses
 * There's not much narrative besides the opening cutscene and the gameplay goal of escaping the dungeons, not horrible but I feel like I could've put more time to this
@@ -20,7 +20,7 @@
 ## TEAM WISE
 * Nearing end of the semester, communication did begin to lack slightly, though not to the point where it became a major issue
 * Still little communication with our coder. While communication between artists had improved, we still didn't know what the coder was up to until the day of class
-# # What would we do differently?
+# What would we do differently?
 ## GAME WISE
 * There could've been more focus on writing narrative rather than just gameplay
 * I hate working with sound 😖 I probably should've made someone else do this because I kept ending up putting it off
