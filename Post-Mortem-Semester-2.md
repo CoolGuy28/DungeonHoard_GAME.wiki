@@ -18,13 +18,14 @@
 * There's not much narrative besides the opening cutscene and the gameplay goal of escaping the dungeons, not horrible but I feel like I could've put more time to this
 * There of course were still a few present bugs
 * Another one time bug that we haven't been able to recreate (Guard disappearing when using the "Guard Action")
+* Enemy movement AI could be more advanced
 ## TEAM WISE
 * Nearing end of the semester, communication did begin to lack slightly, though not to the point where it became a major issue
 * Still little communication with our coder. While communication between artists had improved, we still didn't know what the coder was up to until the day of class
 # What would we do differently?
 ## GAME WISE
 * There could've been a week where the focus was on writing narrative moments rather than just gameplay
-* I hate working with sound 😖 I probably should've made someone else do this because I kept ending up putting it off
+* I hate working with sound 😖 I probably should've made someone else do this because I kept putting it off
 ## TEAM WISE
 * Better organising marketing materials, having left those for too last minute with Lets Break Games
-* Again, just more communication between coder and other members. 
+* Again, just more communication between coder and other members.
