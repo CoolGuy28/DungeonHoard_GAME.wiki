@@ -14,6 +14,7 @@
 # What didn't go well?
 ## GAME WISE
 * We didn't manage to get enemies animated in the overworld or sprites for their corpses
+* Also didn't have the correct enemies imported. We ended up missing 2 of our enemies and didn't have time to import them before LBG so they were replaced with existing enemies, and while not bad, still would've preferred to include all the enemies that were made
 * There's not much narrative besides the opening cutscene and the gameplay goal of escaping the dungeons, not horrible but I feel like I could've put more time to this
 * There of course were still a few present bugs
 * Another one time bug that we haven't been able to recreate (Guard disappearing when using the "Guard Action")
@@ -26,3 +27,4 @@
 * I hate working with sound 😖 I probably should've made someone else do this because I kept ending up putting it off
 ## TEAM WISE
 * Better organising marketing materials, having left those for too last minute with Lets Break Games
+* Again, just more communication between coder and other members. 
