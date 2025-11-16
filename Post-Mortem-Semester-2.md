@@ -9,9 +9,12 @@
 * Communication between team has greatly improved
 * Delegation and completion of tasks were handled much better
 * Very rarely were we behind on tasks
+* There was progress being made every week
 
 ##  What didn't go well?
 ## GAME WISE
+* We didn't manage to get enemies animated in the overworld or sprites for their corpses
+* There's not much narrative besides the opening cutscene and the gameplay goal of escaping the dungeons, not horrible but I feel like I could've put more time to this
 * There of course were still a few present bugs
 * Another one time bug that we haven't been able to recreate (Guard disappearing when using the "Guard Action")
 ## TEAM WISE
@@ -19,6 +22,7 @@
 * Still little communication with our coder. While communication between artists had improved, we still didn't know what the coder was up to until the day of class
 # # What would we do differently?
 ## GAME WISE
-*
+* There could've been more focus on writing narrative rather than just gameplay
+* I hate working with sound 😖 I probably should've made someone else do this because I kept ending up putting it off
 ## TEAM WISE
 * Better organising marketing materials, having left those for too last minute with Lets Break Games
